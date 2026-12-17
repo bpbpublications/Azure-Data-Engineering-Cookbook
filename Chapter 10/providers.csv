@@ -1,0 +1,11 @@
+provider_id,provider_name,specialization,department,city,state,provider_type,active_flag
+DR001,Dr. Ramesh Menon,Cardiology,Heart Care,Chennai,TN,Full-Time,Y
+DR002,Dr. Sunita Rao,Neurology,Neuro Sciences,Bengaluru,KA,Full-Time,Y
+DR003,Dr. Karthik Iyer,Orthopedics,Bone & Joint,Mumbai,MH,Visiting,Y
+DR004,Dr. Anil Verma,General Medicine,Internal Medicine,Delhi,DL,Full-Time,Y
+DR005,Dr. Priya Shah,Gynecology,Women Health,Ahmedabad,GJ,Full-Time,Y
+DR006,Dr. Joseph Thomas,Pediatrics,Child Care,Kochi,KL,Full-Time,Y
+DR007,Dr. Nivedita Sen,Dermatology,Skin Care,Kolkata,WB,Visiting,Y
+DR008,Dr. Rajiv Bansal,Oncology,Cancer Care,Jaipur,RJ,Full-Time,Y
+DR009,Dr. Lakshmi Narayanan,Endocrinology,Diabetes Care,Chennai,TN,Full-Time,Y
+DR010,Dr. Manoj Kulkarni,Pulmonology,Respiratory,Pune,MH,Visiting,Y

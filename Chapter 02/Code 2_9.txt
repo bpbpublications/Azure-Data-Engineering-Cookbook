@@ -1,0 +1,4 @@
+az monitor diagnostic-settings create \
+  --resource /subscriptions/<subscription-id>/resourceGroups/myResourceGroup/providers/Microsoft.Storage/storageAccounts/mydatalakestorage \
+  --workspace <LogAnalyticsWorkspaceId> \
+  --logs '[{"category": "StorageRead", "enabled": true},{"category": "StorageWrite", "enabled": true}]'

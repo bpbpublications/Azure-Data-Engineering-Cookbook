@@ -1,0 +1,16 @@
+encounter_id,patient_id,provider_id,encounter_date,encounter_type,diagnosis,procedure_code,visit_cost,admission_flag,discharge_date
+E0001,P001,DR001,2023-04-01,Outpatient,Hypertension,PROC101,1500,N,
+E0002,P002,DR002,2023-04-02,Outpatient,Migraine,PROC102,1800,N,
+E0003,P003,DR004,2023-04-03,Inpatient,Diabetes,PROC103,25000,Y,2023-04-07
+E0004,P004,DR005,2023-04-04,Outpatient,Pregnancy Check,PROC104,2000,N,
+E0005,P005,DR009,2023-04-05,Inpatient,Type 2 Diabetes,PROC105,32000,Y,2023-04-10
+E0006,P006,DR006,2023-04-06,Outpatient,Flu,PROC106,1200,N,
+E0007,P007,DR003,2023-04-07,Outpatient,Knee Pain,PROC107,2200,N,
+E0008,P008,DR002,2023-04-08,Outpatient,Headache,PROC102,1600,N,
+E0009,P009,DR004,2023-04-09,Inpatient,Hypertension,PROC101,28000,Y,2023-04-13
+E0010,P010,DR001,2023-04-10,Outpatient,Heart Checkup,PROC108,3000,N,
+E0011,P001,DR009,2023-04-15,Outpatient,Diabetes Follow-up,PROC105,1800,N,
+E0012,P002,DR007,2023-04-18,Outpatient,Skin Allergy,PROC109,1400,N,
+E0013,P003,DR008,2023-04-20,Inpatient,Cancer Screening,PROC110,45000,Y,2023-04-25
+E0014,P004,DR004,2023-04-22,Outpatient,Fever,PROC106,1000,N,
+E0015,P005,DR001,2023-04-25,Outpatient,Cardiac Review,PROC108,2800,N

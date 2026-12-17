@@ -1,0 +1,11 @@
+# Assign RBAC role
+az role assignment create \
+  --assignee <userPrincipalName> \
+  --role "Storage Blob Data Contributor" \
+  --scope "/subscriptions/<subscription-id>/resourceGroups/myResourceGroup/providers/Microsoft.Storage/storageAccounts/mydatalakestorage"
+
+# Set ACLs (using Azure Storage Explorer or REST API)
+az storage fs access set \
+  --acl "user::<permissions>,group::<permissions>,other::<permissions>" \
+  --path mycontainer/myfolder \
+  --account-name mydatalakestorage

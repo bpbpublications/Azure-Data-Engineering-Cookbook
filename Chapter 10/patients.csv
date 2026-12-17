@@ -1,0 +1,11 @@
+patient_id,first_name,last_name,gender,date_of_birth,blood_group,phone,email,city,state,insurance_type,record_created_date
+P001,Arjun,Raman,M,1985-04-12,O+,9876543210,arjun.raman@email.com,Chennai,TN,Private,2023-01-10
+P002,Meera,Iyer,F,1990-09-22,A+,9876543211,meera.iyer@email.com,Bengaluru,KA,Corporate,2023-01-15
+P003,Rahul,Sharma,M,1978-02-18,B+,9876543212,rahul.sharma@email.com,Delhi,DL,Government,2023-02-01
+P004,Ananya,Gupta,F,1995-06-05,O-,9876543213,ananya.gupta@email.com,Mumbai,MH,Private,2023-02-10
+P005,Suresh,Kumar,M,1968-11-30,AB+,9876543214,suresh.kumar@email.com,Coimbatore,TN,Government,2023-02-15
+P006,Priya,Nair,F,1988-08-19,A-,9876543215,priya.nair@email.com,Kochi,KL,Private,2023-03-01
+P007,Vikram,Patel,M,1982-01-25,B-,9876543216,vikram.patel@email.com,Ahmedabad,GJ,Corporate,2023-03-05
+P008,Kavya,Reddy,F,1993-12-12,O+,9876543217,kavya.reddy@email.com,Hyderabad,TS,Private,2023-03-10
+P009,Amit,Singh,M,1975-07-07,A+,9876543218,amit.singh@email.com,Jaipur,RJ,Government,2023-03-15
+P010,Neha,Malhotra,F,1987-03-29,B+,9876543219,neha.malhotra@email.com,Chandigarh,CH,Corporate,2023-03-20

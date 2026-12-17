@@ -1,0 +1,5 @@
+az storage fs file move \
+  --account-name mydatalakestorage \
+  --file-system mycontainer \
+  --source-path "raw/2024/06/01/data.csv" \
+  --destination-path "processed/2024/06/01/data.csv"

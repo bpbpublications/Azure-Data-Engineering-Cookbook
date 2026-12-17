@@ -1,0 +1,29 @@
+{
+"type": "Microsoft.Insights/metricAlerts",
+"apiVersion": "2018-03-01",
+"properties": {
+"description": "Alert for Data Factory pipeline failures",
+"severity": 2,
+"enabled": true,
+"scopes": ["/subscriptions/{subscription-id}/resourceGroups/{resource-group}/providers/Microsoft.DataFactory/factories/{factory-name}"],
+"evaluationFrequency": "PT5M",
+"windowSize": "PT5M",
+"criteria": {
+"allOf": [
+{
+"criterionType": "StaticThresholdCriterion",
+"metricName": "FailedPipelineRuns",
+"metricNamespace": "Microsoft.DataFactory/factories",
+"operator": "GreaterThan",
+"threshold": 0,
+"timeAggregation": "Total"
+}
+]
+},
+"actions": [
+{
+"actionGroupId": "/subscriptions/{subscription-id}/resourceGroups/{resource-group}/providers/microsoft.insights/actionGroups/{action-group}"
+}
+]
+}
+}

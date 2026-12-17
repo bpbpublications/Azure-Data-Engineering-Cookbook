@@ -1,0 +1,4 @@
+az storage fs file upload \
+  --account-name mydatalakestorage \
+  --file "localfilepath/data.csv" \
+  --path "mycontainer/data/data.csv"

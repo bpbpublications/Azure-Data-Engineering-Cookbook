@@ -1,0 +1,4 @@
+az storage fs directory create \
+  --account-name mydatalakestorage \
+  --file-system mycontainer \
+  --name "raw/2024/06/01"

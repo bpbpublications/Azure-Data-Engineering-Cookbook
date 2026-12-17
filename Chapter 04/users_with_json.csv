@@ -1,0 +1,11 @@
+user_id,name,email,signup_date,country,preferences
+1,Alex Johnson,alex.j@outlook.com,2022-01-01,US,"{\"language\": \"English\", \"notifications\": {\"email\": true, \"sms\": false}, \"theme\": \"dark\"}"
+2,Sophia Patel,sophia.patel@ukmail.co.uk,2022-01-02,UK,"{\"language\": \"English\", \"notifications\": {\"email\": false, \"sms\": true}, \"theme\": \"light\"}"
+3,Rajesh Kumar,rajesh.kumar@rediffmail.in,2022-01-03,IN,"{\"language\": \"Hindi\", \"notifications\": {\"email\": true, \"sms\": true}, \"theme\": \"dark\"}"
+4,Anna Müller,anna.mueller@gmx.de,2022-01-04,DE,"{\"language\": \"German\", \"notifications\": {\"email\": true, \"sms\": false}, \"theme\": \"light\"}"
+5,Claire Dubois,claire.dubois@orange.fr,2022-01-05,FR,"{\"language\": \"French\", \"notifications\": {\"email\": false, \"sms\": false}, \"theme\": \"dark\"}"
+6,Michael Smith,m.smith@yahoo.com,2022-01-06,US,"{\"language\": \"English\", \"notifications\": {\"email\": true, \"sms\": true}, \"theme\": \"light\"}"
+7,Ananya Sharma,ananya.sharma@gmail.in,2022-01-07,IN,"{\"language\": \"Hindi\", \"notifications\": {\"email\": false, \"sms\": true}, \"theme\": \"dark\"}"
+8,James Brown,james.brown@btinternet.com,2022-01-08,UK,"{\"language\": \"English\", \"notifications\": {\"email\": true, \"sms\": false}, \"theme\": \"light\"}"
+9,François Martin,francois.martin@free.fr,2022-01-09,FR,"{\"language\": \"French\", \"notifications\": {\"email\": true, \"sms\": true}, \"theme\": \"dark\"}"
+10,Lukas Schneider,lukas.schneider@web.de,2022-01-10,DE,"{\"language\": \"German\", \"notifications\": {\"email\": false, \"sms\": true}, \"theme\": \"light\"}"

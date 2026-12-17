@@ -1,0 +1,8 @@
+import azure.functions as func
+from azure.monitor.opentelemetry.exporter import AzureMonitorMetricExporter
+def main(req: func.HttpRequest) -> func.HttpResponse:
+metric_exporter = AzureMonitorMetricExporter(
+connection_string="InstrumentationKey=your-key"
+)
+metric_exporter.track_metric(name="CustomDataLatency", value=123)
+return func.HttpResponse("Metric logged.", status_code=200)

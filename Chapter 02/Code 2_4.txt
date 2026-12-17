@@ -1,0 +1,7 @@
+az storage account create \
+  --name mydatalakestorage \
+  --resource-group myResourceGroup \
+  --location eastus \
+  --sku Standard_LRS \
+  --kind StorageV2 \
+  --enable-hierarchical-namespace true

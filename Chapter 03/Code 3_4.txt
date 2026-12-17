@@ -1,0 +1,6 @@
+Example Configuration (Code):
+"policy": {
+"retry": 3,
+"timeout": "00:20:00",
+"retryIntervalInSeconds": 30
+}

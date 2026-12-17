@@ -1,0 +1,8 @@
+source(output(
+customerId as string,
+customerName as string,
+region as string
+))
+~> filter(customerId != null)
+~> derive(standardizedRegion = toUpper(region))
+~> sink()

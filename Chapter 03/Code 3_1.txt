@@ -1,0 +1,13 @@
+{
+"name": "IngestCustomerData",
+"properties": {
+"activities": [
+{
+"name": "CopyCustomerData",
+"type": "Copy",
+"inputs": [ { "referenceName": "CustomerSource", "type": "DatasetReference" } ],
+"outputs": [ { "referenceName": "CustomerSink", "type": "DatasetReference" } ]
+}
+]
+}
+}
